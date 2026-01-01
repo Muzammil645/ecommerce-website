@@ -47,3 +47,19 @@ const App = () => {
 }
 
 export default App;
+
+// "scripts": {
+  //   // "dev": "vite",
+  //   // "build": "vite build",
+  //   // "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+  //   // "preview": "vite preview"
+  // }
+
+  // "scripts": {
+  // "start": "react-scripts start",
+  // "build": "react-scripts build",
+  // "test": "react-scripts test",
+  // "eject": "react-scripts eject",
+  // "predeploy": "npm run build",
+  // "deploy": "gh-pages -d build"
+  // }
